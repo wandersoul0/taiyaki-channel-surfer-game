@@ -1,0 +1,135 @@
+[gd_scene format=4 uid="uid://d4aylltirmjbi"]
+
+[ext_resource type="FontFile" uid="uid://b34vy0g154x46" path="res://scripts/PixelPurl.ttf" id="1_nwcfo"]
+[ext_resource type="Script" uid="uid://cxhmiyoox2r7y" path="res://scripts/pause_menu.gd" id="2_05uyy"]
+[ext_resource type="PackedScene" uid="uid://daem33s6qqyyc" path="res://scenes/scenes/menus/options_menu/input/input_options_menu.tscn" id="3_kukqi"]
+
+[sub_resource type="Theme" id="Theme_p81d2"]
+default_font = ExtResource("1_nwcfo")
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_kukqi"]
+_data = PackedByteArray("AAADAAUAAAABAAAAggAAAIIAAABKAAAAUklGRkIAAABXRUJQVlA4TDYAAAAvgUAgEA8wJ3MyJ/Mf8FDUSFLUKFmpaxUZNzwbAyQR/Z8AfL0yaCZZ1744qnzzluJBM0k1gQc=")
+size_override = Vector2(130, 130)
+
+[sub_resource type="Theme" id="Theme_kukqi"]
+default_font = ExtResource("1_nwcfo")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5d2l8"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7l7mv"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+anti_aliasing = false
+
+[node name="PauseMenu" type="Control" unique_id=933451463]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_p81d2")
+script = ExtResource("2_05uyy")
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=946297280]
+layout_mode = 0
+offset_left = -239.0
+offset_top = -114.0
+offset_right = 1563.0
+offset_bottom = 863.0
+color = Color(0, 0, 0, 0.6)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=587594148]
+texture_filter = 1
+position = Vector2(569, 311.00003)
+scale = Vector2(5, 4.561538)
+texture = SubResource("PortableCompressedTexture2D_kukqi")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "res://graphics/PauseMenuBG.aseprite",
+"source_uid": 7454536556848850023
+}
+metadata/_aseprite_wizard_source_file_hash_ = "87ecbf6899fb7a534e4ab40d305658e4"
+
+[node name="Label" type="Label" parent="." unique_id=16421194]
+process_mode = 3
+layout_mode = 0
+offset_left = 435.0
+offset_top = 20.0
+offset_right = 707.0
+offset_bottom = 71.0
+theme_override_fonts/font = ExtResource("1_nwcfo")
+theme_override_font_sizes/font_size = 50
+text = "Game Paused"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Controls" parent="." unique_id=1873502651 instance=ExtResource("3_kukqi")]
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 255.0
+offset_top = 79.0
+offset_right = 879.0
+offset_bottom = 597.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="death Screen" type="ColorRect" parent="." unique_id=449916596]
+visible = false
+layout_mode = 0
+offset_left = -218.0
+offset_top = -159.0
+offset_right = 1583.0
+offset_bottom = 910.0
+color = Color(0.15294118, 0.15294118, 0.15294118, 1)
+
+[node name="You Failed" type="Label" parent="death Screen" unique_id=812068734]
+layout_mode = 0
+offset_left = 497.0
+offset_top = 304.0
+offset_right = 1037.0
+offset_bottom = 441.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_nwcfo")
+theme_override_font_sizes/font_size = 160
+text = "You Falied"
+
+[node name="Respawn" type="Button" parent="death Screen" unique_id=1956710047]
+layout_mode = 0
+offset_left = 642.0
+offset_top = 469.0
+offset_right = 892.0
+offset_bottom = 555.0
+theme = SubResource("Theme_kukqi")
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.38431373, 1)
+theme_override_colors/font_pressed_color = Color(0.7372549, 0.60784316, 1, 0)
+theme_override_colors/font_hover_color = Color(0.7372549, 0.60784316, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.7372549, 0.60784316, 1, 1)
+theme_override_fonts/font = ExtResource("1_nwcfo")
+theme_override_font_sizes/font_size = 96
+theme_override_styles/normal = SubResource("StyleBoxFlat_5d2l8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7l7mv")
+text = "Restart"
+
+[connection signal="pressed" from="death Screen/Respawn" to="." method="_on_respawn_pressed"]

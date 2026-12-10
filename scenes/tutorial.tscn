@@ -1,0 +1,80 @@
+[gd_scene format=4 uid="uid://c642yv5ry3ffh"]
+
+[ext_resource type="Script" uid="uid://uhvjaa7s67kh" path="res://scripts/tutorial.gd" id="1_8ho6b"]
+[ext_resource type="FontFile" uid="uid://b34vy0g154x46" path="res://scripts/PixelPurl.ttf" id="2_ph3nu"]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_8ho6b"]
+_data = PackedByteArray("AAADAAUAAAABAAAAggAAAIIAAABKAAAAUklGRkIAAABXRUJQVlA4TDYAAAAvgUAgEA8wJ3MyJ/Mf8FDUSFLUKFmpaxUZNzwbAyQR/Z8AfL0yaCZZ1744qnzzluJBM0k1gQc=")
+size_override = Vector2(130, 130)
+
+[node name="Tutorial" type="Control" unique_id=1952791760]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8ho6b")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=466205892]
+texture_filter = 1
+position = Vector2(140.00005, 83.750015)
+scale = Vector2(2.1230762, 1.2961539)
+texture = SubResource("PortableCompressedTexture2D_8ho6b")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "res://graphics/PauseMenuBG.aseprite",
+"source_uid": 7454536556848850023
+}
+metadata/_aseprite_wizard_source_file_hash_ = "87ecbf6899fb7a534e4ab40d305658e4"
+
+[node name="Label" type="Label" parent="." unique_id=1394214632]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 35.0
+offset_right = 266.0
+offset_bottom = 58.0
+theme_override_fonts/font = ExtResource("2_ph3nu")
+theme_override_font_sizes/font_size = 24
+text = "Welcome to CHANNEL SURFER."
+autowrap_mode = 3
+
+[node name="Label3" type="Label" parent="." unique_id=1811845375]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 13.0
+offset_right = 293.0
+offset_bottom = 36.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_ph3nu")
+theme_override_font_sizes/font_size = 24
+text = "Tutorial"
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="." unique_id=350025528]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 137.0
+offset_right = 293.0
+offset_bottom = 160.0
+theme_override_colors/font_color = Color(0.50980395, 0, 0.8509804, 1)
+theme_override_fonts/font = ExtResource("2_ph3nu")
+theme_override_font_sizes/font_size = 24
+text = "Press E to continue."
+autowrap_mode = 3

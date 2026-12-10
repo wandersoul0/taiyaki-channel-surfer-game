@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://fn4parngarcp"
+path="res://.godot/imported/Platform_Edges.aseprite-51b170d7ed2d8b62093c0df35b0b96d9.res"
+
+[deps]
+
+source_file="res://graphics/Platform_Edges.aseprite"
+dest_files=["res://.godot/imported/Platform_Edges.aseprite-51b170d7ed2d8b62093c0df35b0b96d9.res"]
+
+[params]
+

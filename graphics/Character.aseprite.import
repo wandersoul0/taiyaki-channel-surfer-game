@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://bi3y0rjjj7vgm"
+path="res://.godot/imported/Character.aseprite-6d4b61b18e9f529ebeb9ee4ea9020e7c.res"
+
+[deps]
+
+source_file="res://graphics/Character.aseprite"
+dest_files=["res://.godot/imported/Character.aseprite-6d4b61b18e9f529ebeb9ee4ea9020e7c.res"]
+
+[params]
+

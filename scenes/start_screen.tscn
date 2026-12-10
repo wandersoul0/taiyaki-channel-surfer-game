@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://bspkat8gxlc0y"]
+
+[ext_resource type="Script" uid="uid://dbr746eqpoacd" path="res://scripts/start_screen.gd" id="1_o7i0r"]
+[ext_resource type="FontFile" uid="uid://b34vy0g154x46" path="res://scripts/PixelPurl.ttf" id="2_he1sj"]
+
+[sub_resource type="Theme" id="Theme_8ho6b"]
+default_font = ExtResource("2_he1sj")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ph3nu"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o7i0r"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_he1sj"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+anti_aliasing = false
+
+[node name="Start_Screen" type="Control" unique_id=526152305]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o7i0r")
+
+[node name="Play" type="Button" parent="." unique_id=1217489004]
+layout_mode = 0
+offset_left = 568.0
+offset_top = 257.0
+offset_right = 706.0
+offset_bottom = 343.0
+theme = SubResource("Theme_8ho6b")
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_focus_color = Color(0.7372549, 0.60784316, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.7372549, 0.64705884, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.7372549, 0.64705884, 1, 1)
+theme_override_fonts/font = ExtResource("2_he1sj")
+theme_override_font_sizes/font_size = 96
+theme_override_styles/normal = SubResource("StyleBoxFlat_ph3nu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_o7i0r")
+text = "Play"
+
+[node name="Tutorial" type="Button" parent="." unique_id=1804472162]
+layout_mode = 0
+offset_left = 511.0
+offset_top = 347.0
+offset_right = 761.0
+offset_bottom = 433.0
+theme = SubResource("Theme_8ho6b")
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.38431373, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.7372549, 0.60784316, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.7372549, 0.60784316, 1, 1)
+theme_override_fonts/font = ExtResource("2_he1sj")
+theme_override_font_sizes/font_size = 96
+theme_override_styles/normal = SubResource("StyleBoxFlat_ph3nu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_he1sj")
+text = "Tutorial"
+
+[node name="Label" type="Label" parent="." unique_id=382814241]
+layout_mode = 0
+offset_left = 242.0
+offset_top = 31.0
+offset_right = 1042.0
+offset_bottom = 168.0
+theme_override_fonts/font = ExtResource("2_he1sj")
+theme_override_font_sizes/font_size = 160
+text = "Channel Surfer"
+
+[connection signal="pressed" from="Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Tutorial" to="." method="_on_tutorial_pressed"]

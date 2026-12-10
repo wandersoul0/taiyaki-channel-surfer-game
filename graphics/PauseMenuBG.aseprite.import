@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://dehbel6y0ytpn"
+path="res://.godot/imported/PauseMenuBG.aseprite-4c1e42ed584934da6c5119b0ab35ce5d.res"
+
+[deps]
+
+source_file="res://graphics/PauseMenuBG.aseprite"
+dest_files=["res://.godot/imported/PauseMenuBG.aseprite-4c1e42ed584934da6c5119b0ab35ce5d.res"]
+
+[params]
+
